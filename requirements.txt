@@ -1,6 +1,5 @@
-streamlit
-PyMuPDF
-langchain-groq
-pillow
-python-dotenv
-fpdf
+streamlit>=1.40,<2
+pymupdf>=1.24
+groq>=0.30
+fpdf2>=2.7.8
+python-dotenv>=1.0
